@@ -1,0 +1,8 @@
+# This directory will contain all tRPC routers
+# Example structure:
+# - submission.ts
+# - review.ts
+# - user.ts
+# - points.ts
+# - leaderboard.ts
+
